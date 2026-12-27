@@ -33,13 +33,17 @@ The script sends a hostile sample customer message (including a request for lega
 - The key is read from the `GEMINI_API_KEY` environment variable and is never stored in code. Do not commit `.env`.
 - The default model is `gemini-3.5-flash-lite`. Model names change over time: if you get a 404 "model not found" error, set `GEMINI_MODEL` in `.env` to a currently available Gemini model.
 - `google-generativeai` is a deprecated package (it prints a `FutureWarning`) but is used here as specified by the assignment. A future version should migrate to `google-genai`.
-
 ## BLEU evaluation
+
+```bash
+python src/bleu_evaluation.py
+```
+
+Prints the overall BLEU score for the 20-sentence English-to-French sample and the five lowest-scoring sentences for human review.
+
 ## Author
 
 Aya Elrahman
-```bash
-python src/bleu_evaluation.py
 ```
 
 Prints the overall BLEU score for the 20-sentence English-to-French sample and the five lowest-scoring sentences for human review.
