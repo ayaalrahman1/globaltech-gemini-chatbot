@@ -35,7 +35,9 @@ The script sends a hostile sample customer message (including a request for lega
 - `google-generativeai` is a deprecated package (it prints a `FutureWarning`) but is used here as specified by the assignment. A future version should migrate to `google-genai`.
 
 ## BLEU evaluation
+## Author
 
+Aya Elrahman
 ```bash
 python src/bleu_evaluation.py
 ```
